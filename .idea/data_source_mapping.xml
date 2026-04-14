@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$PROJECT_DIR$/tilas-manamegent/src/main/java/com/itheima/mapper/ClazzMapper.java" value="95a739b6-0e3c-44c3-920d-0646f75ae303" />
+    <file url="file://$PROJECT_DIR$/tilas-manamegent/src/main/java/com/itheima/mapper/DeptMapper.java" value="95a739b6-0e3c-44c3-920d-0646f75ae303" />
+    <file url="file://$PROJECT_DIR$/tilas-manamegent/src/main/java/com/itheima/mapper/EmpExprMapper.java" value="95a739b6-0e3c-44c3-920d-0646f75ae303" />
+    <file url="file://$PROJECT_DIR$/tilas-manamegent/src/main/java/com/itheima/mapper/EmpLogMapper.java" value="95a739b6-0e3c-44c3-920d-0646f75ae303" />
+    <file url="file://$PROJECT_DIR$/tilas-manamegent/src/main/java/com/itheima/mapper/EmpMapper.java" value="95a739b6-0e3c-44c3-920d-0646f75ae303" />
+    <file url="file://$PROJECT_DIR$/tilas-manamegent/src/main/java/com/itheima/mapper/StudentMapper.java" value="95a739b6-0e3c-44c3-920d-0646f75ae303" />
+  </component>
+</project>
